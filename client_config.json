@@ -6,6 +6,6 @@
         "game_url": "https://samp-mobile.shop/gta-mobile/launcher/android-159.apk",
         "version_code": 100,
         "url_launcher": "https://samp-mobile.shop/gta-mobile/launcher/android-159.apk",
-        "url_cache_files": "https://samp-mobile.shop/files.json"
+        "url_cache_files": "https://raw.githubusercontent.com/syntax-env/API/refs/heads/main/files.json"
     }
 }
